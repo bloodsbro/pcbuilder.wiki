@@ -27,6 +27,6 @@
 - [Безопасность](Security)
 
 ## Дополнительные ресурсы
-- [GitHub Repository](https://github.com/bloodsbro/pc-builder)
-- [Issues](https://github.com/bloodsbro/pc-builder/issues)
+- [GitHub Repository](https://github.com/bloodsbro/pcbuilder)
+- [Issues](https://github.com/bloodsbro/pcbuilder/issues)
 - [Changelog](Changelog)
