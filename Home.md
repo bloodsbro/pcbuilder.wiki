@@ -29,4 +29,4 @@
 ## Дополнительные ресурсы
 - [GitHub Repository](https://github.com/bloodsbro/pc-builder)
 - [Issues](https://github.com/bloodsbro/pc-builder/issues)
-- [Changelog](https://github.com/bloodsbro/pc-builder/blob/main/CHANGELOG.md)
+- [Changelog](Changelog)
