@@ -13,3 +13,5 @@
 * ## [Аутентификация](Authentication)
 
 * ## [Nuxt Setup](Nuxt-Setup)
+
+* ## [Changelog](Changelog)
