@@ -1,7 +1,3 @@
-[Главная](Home) | [Обзор](Overview) | [Разработка](Development) | [Развертывание](Deployment) | [База данных](Database) | [API](API) | [Аутентификация](Authentication) | [Nuxt Setup](Nuxt-Setup)
-
----
-
 # Безопасность
 
 ## Аутентификация
